@@ -235,3 +235,8 @@ results/data, results/plots    generated outputs
 
 *Built as project "P": the human concept of love, examined with chemistry,
 biology and maths — and with the honesty to say where the proof stops.*
+
+
+## Documentation
+
+- [Evidence and limits](docs/evidence_and_limits.md)
